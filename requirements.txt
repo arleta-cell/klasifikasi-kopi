@@ -1,0 +1,6 @@
+panda
+matpltlib
+seaborn
+scikit-learn
+joblib
+streamlit
